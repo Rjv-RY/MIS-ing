@@ -2,8 +2,12 @@ services:
   postgres:
     image: 'postgres:latest'
     environment:
-      - 'POSTGRES_DB=mydatabase'
-      - 'POSTGRES_PASSWORD=secret'
-      - 'POSTGRES_USER=myuser'
+      - 'POSTGRES_DB=erp'
+      - 'POSTGRES_PASSWORD=erp'
+      - 'POSTGRES_USER=rep_dev_only'
     ports:
       - '5432'
+    volumes:
+      - 'pgdata:/var/lib/postgresql'
+volumes:
+  pgdata:
