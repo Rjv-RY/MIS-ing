@@ -3,8 +3,8 @@ services:
     image: 'postgres:latest'
     environment:
       - 'POSTGRES_DB=erp'
-      - 'POSTGRES_PASSWORD=erp'
-      - 'POSTGRES_USER=rep_dev_only'
+      - 'POSTGRES_PASSWORD=rep_dev_only'
+      - 'POSTGRES_USER=erp'
     ports:
       - '5432'
     volumes:
